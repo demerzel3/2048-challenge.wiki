@@ -1,5 +1,3 @@
-## Introduction and motivation
-
 If you're like me and you played the original 2048 a lot, you have probably come to the point where you got your strategy in place and you can go on basically on autopilot. Except when you **make a mistake** and the board ends up a mess.
 Game after game I learned to like those situations, in which you have to stop and figure out a way to make things straight again. That's where this experiment starts.
 
