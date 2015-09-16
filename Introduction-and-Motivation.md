@@ -8,7 +8,7 @@ Game after game I learned to like those situations, in which you have to stop an
 
 **Difference #1:** the game starts with a (semi) randomly generated board, crowded with tiles. This is called a level, and also the mess you have to fix. 
 
-**Difference #2:** you are declared a winner as soon as you build a tile bigger than anything else on the board. E.g. if the highest number on the board is 512, your goal is to build a tile worth 1024. 
+**Difference #2:** you are declared a winner as soon as you build a tile bigger than anything else on the board. *E.g. if the highest number on the board is 512, your goal is to build a tile with 1024 on it.* 
 
 **Difference #3:** number of moves count, the less the better.
 
