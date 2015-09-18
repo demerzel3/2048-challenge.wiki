@@ -1,3 +1,3 @@
-See [Introduction and Motivation](../Introduction-and-Motivation)
+See [Introduction and Motivation](Introduction-and-Motivation)
 
 
