@@ -1,1 +1,3 @@
-Welcome to the 2048-challenge wiki!
+See [Introduction and Motivation](../Introduction-and-Motivation)
+
+
